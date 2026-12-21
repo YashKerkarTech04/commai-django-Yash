@@ -1,93 +1,126 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Modes Page</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-        body {
-            background-color: #121212;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            text-align: center;
-            color: white;
-        }
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        .container {
-            background: #1e1e1e;
-            padding: 30px;
-            border-radius: 15px;
-            box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
-        }
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
 
-        .btn-mode {
-            position: relative;
-            width: 200px;
-            height: 200px;
-            font-size: 18px;
-            margin: 10px;
-            border-radius: 50%;
-            border: none;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: bold;
-            outline: none;
-            border: 4px #3b3838 solid;
-        }
+   <!--=============== SWIPER CSS ===============-->
+   <link rel="stylesheet" href="{% static 'css/swiper-bundle.min.css' %}">
 
-        .easy {
-            background-color: #28a745;
-            color: white;
-        }
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="{% static 'css/cards.css' %}">
 
-        .medium {
-            background-color: #ffc107;
-            color: black;
-        }
-
-        .difficult {
-            background-color: #dc3545;
-            color: white;
-        }
-
-        .easy:hover {
-            background-color: #093b15;
-        }
-
-        .medium:hover {
-            background-color: #5d4a12;
-        }
-
-        .difficult:hover {
-            background-color: #531017;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-    </style>
+   <title>Actvities</title>
 </head>
-
 <body>
-    <div class="container">
-        <h1 class="mb-4">Improve Your Communication Skills with Fun Activities!</h1>
-        <h4 class="mb-4 text-secondary">Click on your preferred mode to begin!</h4>
-        <button class="btn btn-mode easy">
-            <a href="{% url 'easy_mode' %}">Easy</a>
-        </button>
-        <button class="btn btn-mode medium">
-            <a href="#">Intermediate</a>
-        </button>
-        <button class="btn btn-mode difficult">
-            <a href="#">Advanced</a>
-        </button>
-    </div>
-</body>
+   <section class="container">
+      <div class="card__container swiper">
+         <div class="card__content">
+            <div class="swiper-wrapper">
+               <article class="card__article swiper-slide">
+                  <div class="card__image">
+                     <img src="{% static 'img/quiz.png' %}" alt="quizImg" class="card__img">
+                     <div class="card__shadow"></div>
+                  </div>
+   
+                  <div class="card__data">
+                     <h3 class="card__name">Quiz</h3>
+                     <p class="card__description">
+                        Enhance your communication skills with our interactive quiz! Test your knowledge and receive instant feedback on every answer. Whether you're a beginner or an expert, it doesn't matter, start the quiz now and become a better communicator!
+                     </p>
+   
+                     <a href="#" class="card__button">Start</a>
+                  </div>
+               </article>
+   
+               <article class="card__article swiper-slide">
+                  <div class="card__image">
+                     <img src="{% static 'img/Drag_Drop.png' %}" alt="image" class="card__img">
+                     <div class="card__shadow"></div>
+                  </div>
+   
+                  <div class="card__data">
+                     <h3 class="card__name">Drag & Drop</h3>
+                     <p class="card__description">
+                        Enhance your communication skills with our interactive Drag and Drop! Test your understanding and improve with instant feedback. Whether you're a beginner or an expert, it doesn't matter - engage, learn and level up your skills.
+                     </p>
+   
+                     <a href="#" class="card__button">Start</a>
+                  </div>
+               </article>
+   
+               <article class="card__article swiper-slide">
+                  <div class="card__image">
+                     <img src="{% static 'img/SpeakSentence.png' %}" alt="image" class="card__img">
+                     <div class="card__shadow"></div>
+                  </div>
+   
+                  <div class="card__data">
+                     <h3 class="card__name">Speak the Sentence</h3>
+                     <p class="card__description">
+                        Enhance your communication skills with 'Speak the Sentence'! Interact with a chatbot, choose the correct response, and speak aloud. Your speech is transcribed and analyzed for accuracy, helping improving your pronunication and fluency.
+                     </p>
+   
+                     <a href="#" class="card__button">Start</a>
+                  </div>
+               </article>
+   
+               <article class="card__article swiper-slide">
+                  <div class="card__image">
+                     <img src="{% static 'img/WriteOnTopic.png' %}" alt="image" class="card__img">
+                     <div class="card__shadow"></div>
+                  </div>
+   
+                  <div class="card__data">
+                     <h3 class="card__name">Write on a Topic</h3>
+                     <p class="card__description">
+                        Enhance your communication with 'Write on a Topic'! Choose a topic, express your thoughts, and get instant feedback on your grammar and spelling. Whether you're a beginner or an expert, practice and sharpen your communication.
+                     </p>
+   
+                     <a href="#" class="card__button">Start</a>
+                  </div>
+               </article>
 
+               <article class="card__article swiper-slide">
+                  <div class="card__image">
+                     <img src="{% static 'img/Fill_in_blanks.png' %}" alt="image" class="card__img">
+                     <div class="card__shadow"></div>
+                  </div>
+   
+                  <div class="card__data">
+                     <h3 class="card__name">Fill in the blanks</h3>
+                     <p class="card__description">
+                        Enhance your communication with 'Fill in the Blanks'! Complete sentences by choosing the right words and get feedback on your accuracy. Whether you're a beginner or an expert, practice vocabulary and grammar while having fun.
+                     </p>
+   
+                     <a href="#" class="card__button">Start</a>
+                  </div>
+               </article>
+            </div>
+         </div>
+
+         <!-- Navigation buttons -->
+         <div class="swiper-button-next">
+            <i class="ri-arrow-right-s-line"></i>
+         </div>
+         
+         <div class="swiper-button-prev">
+            <i class="ri-arrow-left-s-line"></i>
+         </div>
+
+         <!-- Pagination -->
+         <div class="swiper-pagination"></div>
+      </div>
+   </section>
+   
+   <!--=============== SWIPER JS ===============-->
+   <script src="{% static 'js/swiper-bundle.min.js' %}"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="{% static 'js/card-main.js' %}"></script>
+</body>
 </html>

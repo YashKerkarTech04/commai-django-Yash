@@ -2,6 +2,10 @@ from django.contrib import admin
 from . import views
 from django.urls import path, include
 
+admin.site.site_header = "CommAI Admin Panel"   # Top-left heading & login page header
+admin.site.site_title = "CommAI"            # Browser tab title (<title> tag)
+admin.site.index_title = "Welcome to CommAI"  # Main subheading on the admin index page
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('app.urls')),  # Now correctly includes login view and auth paths from 'app.urls'
