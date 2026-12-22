@@ -1,3 +1,5 @@
+# views.py (commai folder)
+
 from django.shortcuts import render, redirect
 from django.http import HttpResponse
 from app.middlewares import auth, guest
@@ -83,9 +85,6 @@ def results(request):
     grammer_spelling = evaluate_grammer_spelling(user_text)
     level = select_level(user_text)
     summary = commai_summarys(user_text)
-    emotion = predict_emotion(r"C:\Users\Admin\OneDrive\Desktop\commai-django\commai\intelligence\DATASET\train\7\train_09753_aligned.jpg")
-    #courses = recommend_courses(user_text).to_dict(orient='records')
-    courses = recommend_courses(user_text)
     # print(evaluation)
     # print(grammer_spelling)
     # print(level)
@@ -94,7 +93,7 @@ def results(request):
     # print(courses)
     print("Done from views.py...")
 
-    return render(request, "results.html", {"results": evaluation, "grammer_spelling": grammer_spelling, "level": level, "summary": summary, "emotion": emotion, "courses": courses})
+    return render(request, "results.html", {"results": evaluation, "grammer_spelling": grammer_spelling, "level": level, "summary": summary})
 
 @csrf_exempt
 def submit_conversation(request):
@@ -180,38 +179,6 @@ def speech_interaction(request):
 def daily_tasks(request):
     return render(request, 'services/daily_tasks.html')
 
-def easy_mode(request):
-    return render(request, 'services/easy_mode.html')
-
-# def submit_writing_exercise(request):
-#     """Handle the submission of writing exercises."""
-#     if request.method == 'POST':
-#         text = request.POST.get('writing_task')  # Correct form access
-#         corrected_text = spell_checker_module.correct_spell(text)  # Correct spelling mistakes
-#         corrected_grammar,errors_count,suggestions = spell_checker_module.get_grammar_errors(text)  # Correct grammar errors
-#         # Use Django's messages framework to pass the data to the template
-        
-#         # Show grammar corrections along with suggestions
-#         if errors_count > 0:
-#             messages.success(request, f"Corrected text: {corrected_text}")
-#             messages.success(request, f"Grammatical Errors & misspelled Words: {corrected_grammar}")
-#             # messages.success(request, f"Suggestions: {suggestions}")
-#         else:
-#             messages.success(request, "No grammar errors found.")
-        
-#         return redirect('daily_tasks')  # Redirect to the daily tasks page
-    
-#     return redirect('daily_tasks')  # Redirect to the daily tasks page 
-
-# def submit_speaking_exercise(request):
-#     """Handle the submission of speaking exercises."""
-#     if request.method == 'POST':
-#         speaking_topic = request.POST.get('speaking_topic')
-#         # Process the speaking topic here
-#         print(f"Speaking Topic Received: {speaking_topic}")  # For debugging purposes
-#         return HttpResponse("Thank you for submitting your speaking exercise!")
-#     return redirect('daily_tasks')  # Redirect to the daily tasks page if not POST
-
 def partners(request):
     return render(request, 'partners/partners.html')
 
@@ -220,7 +187,6 @@ def contactus(request):
         name = request.POST.get('name')
         email = request.POST.get('email')
         message = request.POST.get('message')
-        # Process the form data (e.g., save it to the database)
         return HttpResponse('Thank you for contacting us!')
     return render(request, 'more/contactus.html')
 

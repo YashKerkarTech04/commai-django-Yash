@@ -2,9 +2,9 @@ from django.contrib import admin
 from . import views
 from django.urls import path, include
 
-admin.site.site_header = "CommAI Admin Panel"   # Top-left heading & login page header
-admin.site.site_title = "CommAI"            # Browser tab title (<title> tag)
-admin.site.index_title = "Welcome to CommAI"  # Main subheading on the admin index page
+admin.site.site_header = "CommAI Admin Panel"   
+admin.site.site_title = "CommAI"            
+admin.site.index_title = "Welcome to CommAI"  
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -18,5 +18,6 @@ urlpatterns = [
 
     path('services/speech_interaction/', views.speech_interaction, name='speech_interaction'),
     path('services/daily_tasks/', views.daily_tasks, name='daily_tasks'),
+    path('activities/', include('activities.urls')),
     path('contactus/contactus/', views.contactus, name='contactus'),
 ]

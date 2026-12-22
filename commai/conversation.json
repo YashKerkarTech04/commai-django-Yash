@@ -1,10 +1,10 @@
 [
     {
         "sender": "User",
-        "text": "hii"
+        "text": "Hii its me"
     },
     {
         "sender": "AI",
-        "text": "Hey there! \ud83d\udc4b How can I help you sharpen your communication skills today?"
+        "text": "Hey there! \ud83d\udc4b How\u2019s it going? Anything specific you\u2019d like to dive into or practice today?"
     }
 ]

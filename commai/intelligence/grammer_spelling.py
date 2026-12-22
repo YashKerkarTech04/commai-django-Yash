@@ -57,7 +57,3 @@ def evaluate_grammer_spelling(text):
 
 
 
-# print(evaluate_grammer_spelling("Remember the name - Ankit and Yash , they are the founders of Commai"))
-
-
-
