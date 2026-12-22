@@ -11,16 +11,9 @@
   border-radius: 10px;
 }
 
-/* Dropdown toggle should not be fully colored red */
 .navbar-nav .dropdown-toggle.dropdown-active {
-  /* background-color: transparent !important; */
-  /* Keep original color */
   color: black !important;
-  /* Only change text color */
 }
-
-
-
 
 .navbar-brand {
   font-size: 1.5rem;
@@ -53,8 +46,6 @@
   cursor:pointer;
 }
 
-
-
 .github {
   position: absolute;
   right: 15px;
@@ -86,6 +77,7 @@ nav {
 }
 
 .navbar-nav .nav-item a {
+  border-radius: 10px;
   color: black !important;
 }
 
@@ -108,13 +100,12 @@ nav {
   text-decoration: none;
   /* Removes underline from links */
   color: black;
-  /* Set color to white or any color you like */
 }
 
 
 .navbar-nav .nav-item a:hover {
   background-color: black;
-  border-radius: 10px;
+  /* border-radius: 10px; */
   color: white !important;
 }
 
