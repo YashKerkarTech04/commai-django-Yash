@@ -27,7 +27,7 @@ The system evaluates communication across multiple parameters, provides detailed
 ![TextStat](https://img.shields.io/badge/TextStat-Readability-4B8BBE?style=for-the-badge)
 ![Scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![LanguageTool](https://img.shields.io/badge/LanguageTool-Grammar%20API-2E8B57?style=for-the-badge)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-AI%20Integration-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Groq API](https://img.shields.io/badge/Google%20Gemini-AI%20Integration-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![OpenAI Whisper](https://img.shields.io/badge/OpenAI%20Whisper-Planned-6E6E6E?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
